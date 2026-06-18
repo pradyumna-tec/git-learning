@@ -1,1 +1,2 @@
 Today I started learning Git.
+I am learning git step by step.
