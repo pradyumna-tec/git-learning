@@ -1,3 +1,3 @@
 Today I started learning Git.
-I am learning git step by step.
+I am learning git in a fun  way.
 This is an experiment branch.
